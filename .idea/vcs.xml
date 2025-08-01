@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/AdminServer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ApiGatway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Banner" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/CircuitBreaker" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DataJpa01" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DataJpa02CustomQueries" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DataJpa_CompositeKey" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DataJpa_OneToMany" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DependencyInjection" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ecommerce" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/GreetApi" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/JaxB_App" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/MediaTypes" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Portfolio" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Runners" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ServiceRegistry" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SpringSecurityBasic" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SpringWebMvc01" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SpringWebMvc02" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Ticket" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/WelcomeApi" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/springSecurity" vcs="Git" />
+  </component>
+</project>
